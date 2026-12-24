@@ -6,7 +6,7 @@
 **IT & Information Systems Graduate | Front-End Web & Flutter Mobile Developer**  
 خريج بكالوريوس نظم معلومات — جامعة الملكة أروى (2022–2026) | صنعاء، اليمن
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-a776747771--ops.github.io-00E5FF?style=for-the-badge)](https://a776747771-ops.github.io/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-abdulrahman--sm.github.io-00E5FF?style=for-the-badge)](https://abdulrahman-sm.github.io/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+967_776747771-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967776747771)
 [![Email](https://img.shields.io/badge/Email-a776747771%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a776747771@gmail.com)
 
@@ -27,12 +27,12 @@
 
 | المشروع / Project | النوع / Type | الرابط المباشر / Live Demo |
 | :--- | :---: | :---: |
-| **موقعي الشخصي والسيرة الذاتية (Portfolio & CV)** | Bilingual Web App + CMS | [فتح الموقع](https://a776747771-ops.github.io/) |
-| **شركة المالك للتجارة والاستيراد (Al-Malek Co.)** | Corporate Website + CMS | [فتح الموقع](https://a776747771-ops.github.io/almalek-website/) |
-| **النادي اليمني للسياحة والسيارات (YCTA)** | Multilingual Portal + News | [فتح الموقع](https://a776747771-ops.github.io/ycta-website/) |
-| **شركة جلوبال للتأمين (Global Insurance)** | Corporate Website + i18n | [فتح الموقع](https://a776747771-ops.github.io/global-insurance/) |
-| **nana_cornerr \| متجر الشوكولاتة الفاخرة** | E-Commerce Store + Admin | [فتح المتجر](https://a776747771-ops.github.io/chocolate-store/) |
-| **تطبيق بقالة (Baqqala App)** | Flutter & Firebase Mobile App | [عرض التفاصيل](https://a776747771-ops.github.io/#projects) |
+| **موقعي الشخصي والسيرة الذاتية (Portfolio & CV)** | Bilingual Web App + CMS | [فتح الموقع](https://abdulrahman-sm.github.io/) |
+| **شركة المالك للتجارة والاستيراد (Al-Malek Co.)** | Corporate Website + CMS | [فتح الموقع](https://abdulrahman-sm.github.io/almalek-website/) |
+| **النادي اليمني للسياحة والسيارات (YCTA)** | Multilingual Portal + News | [فتح الموقع](https://abdulrahman-sm.github.io/ycta-website/) |
+| **شركة جلوبال للتأمين (Global Insurance)** | Corporate Website + i18n | [فتح الموقع](https://abdulrahman-sm.github.io/global-insurance/) |
+| **nana_cornerr \| متجر الشوكولاتة الفاخرة** | E-Commerce Store + Admin | [فتح المتجر](https://abdulrahman-sm.github.io/chocolate-store/) |
+| **تطبيق بقالة (Baqqala App)** | Flutter & Firebase Mobile App | [عرض التفاصيل](https://abdulrahman-sm.github.io/#projects) |
 
 ---
 
@@ -63,4 +63,4 @@
 - **Location:** Sana'a, Yemen (صنعاء، اليمن)
 - **Phone / WhatsApp:** +967 776747771
 - **Email:** a776747771@gmail.com
-- **Portfolio:** https://a776747771-ops.github.io/
+- **Portfolio:** https://abdulrahman-sm.github.io/
