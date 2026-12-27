@@ -9,6 +9,7 @@
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-abdulrahman--sm.github.io-00E5FF?style=for-the-badge)](https://abdulrahman-sm.github.io/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+967_776747771-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/967776747771)
 [![Email](https://img.shields.io/badge/Email-a776747771%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:a776747771@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@9tt__d-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/9tt_d)
 
 </div>
 
@@ -63,4 +64,5 @@
 - **Location:** Sana'a, Yemen (صنعاء، اليمن)
 - **Phone / WhatsApp:** +967 776747771
 - **Email:** a776747771@gmail.com
+- **Instagram:** [@9tt_d](https://www.instagram.com/9tt_d)
 - **Portfolio:** https://abdulrahman-sm.github.io/
