@@ -33,7 +33,7 @@
 | **النادي اليمني للسياحة والسيارات (YCTA)** | Multilingual Portal + News | [فتح الموقع](https://abdulrahman-sm.github.io/ycta-website/) |
 | **شركة جلوبال للتأمين (Global Insurance)** | Corporate Website + i18n | [فتح الموقع](https://abdulrahman-sm.github.io/global-insurance/) |
 | **nana_cornerr \| متجر الشوكولاتة الفاخرة** | E-Commerce Store + Admin | [فتح المتجر](https://abdulrahman-sm.github.io/chocolate-store/) |
-| **تطبيق بقالة (Baqqala App)** | Flutter & Firebase Mobile App | [عرض التفاصيل](https://abdulrahman-sm.github.io/#projects) |
+| **تطبيق ورّد (Warrad App)** | Flutter & Firebase Mobile App | [عرض التفاصيل](https://abdulrahman-sm.github.io/#projects) |
 
 ---
 
